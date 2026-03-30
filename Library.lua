@@ -1,7 +1,4 @@
---[[
-	User Interface Library
-	Made by Late
-]]
+print("Library is loading please wait...")
 
 --// Connections
 local GetService = game.GetService
@@ -9,6 +6,7 @@ local Connect = game.Loaded.Connect
 local Wait = game.Loaded.Wait
 local Clone = game.Clone 
 local Destroy = game.Destroy 
+
 
 if (not game:IsLoaded()) then
 	local Loaded = game.Loaded
